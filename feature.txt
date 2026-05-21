@@ -1,0 +1,1 @@
+new feature by Student B - adds user authentication support
